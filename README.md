@@ -1,10 +1,9 @@
 ## Alireza Vafisani
 
-I study computer science at the University of Calgary and finish in December 2026.
+I study computer science at the University of Calgary and finish in December 2026. I am interested in using AI for good.
 
 This summer I was a research assistant on GenVolVis, three agents on one open 31B model that turn one English sentence and a raw CT scan into a 3D rendering. Against a ParaView MCP agent on 23 tasks, judged by Claude Opus 4.6 and GPT-5, it did as well or better on 17 and used about a seventh of the tokens. [The live demo is here](https://dnlmznj4j9j7n.cloudfront.net).
 
-I hold an open work permit valid until 2028, so I can work for any employer in Canada full time, with no sponsorship and no LMIA on your side.
 
 ### Start here
 
