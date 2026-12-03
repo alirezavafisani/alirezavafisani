@@ -1,11 +1,27 @@
 ## Alireza Vafisani
 
-I study computer science at the University of Calgary and finish in December 2026. I am interested in using AI for good.
+I study computer science at the University of Calgary, with a minor in data science, and I finish in December 2026. I use AI to solve a customer's business problem. I am looking for a full time AI engineering job in Canada, and I live in Calgary.
 
-This summer I was a research assistant on GenVolVis, three agents on one open 31B model that turn one English sentence and a raw CT scan into a 3D rendering. I compared it against a ParaView MCP agent on 23 volume rendering tasks. It did as well or better on 17 under a Claude Opus 4.6 judge and on 13 under GPT-5, and used about a seventh of the tokens. [The live demo is here](https://dnlmznj4j9j7n.cloudfront.net).
+### Built and deployed
 
-[MenuElf](https://github.com/alirezavafisani/MenuElf) searches 19,500 real dishes across 642 Calgary restaurants by what you are craving, and it is [live](https://menuelfapp.com).
+**IRIS** is a staff scheduling app for the managers of an eye clinic where I work. It uses Python, FastAPI and the Claude API, with hybrid search over approved answers. The code is not public yet.
 
-At Enbridge, as a data science co-op in fall 2024, I built a Python and PySpark pipeline that pulls metadata for around 100 machine learning models across 4 Azure Databricks workspaces into a Power BI dashboard that updates itself, for managers who are not technical.
+**GenVolVis** is a three agent pipeline that turns a written request into a 3D volume rendering. It is live at [genvolvis.app](https://genvolvis.app). The code is not public yet.
 
-alireza.vafisani@ucalgary.ca &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/alireza-vafisani) &nbsp;·&nbsp; Calgary, Alberta
+**[MenuElf](https://github.com/alirezavafisani/MenuElf)** searches dishes across Calgary restaurants by what you are craving. It is live at [menuelfapp.com](https://menuelfapp.com).
+
+### Other work
+
+[crowdfish](https://github.com/alirezavafisani/crowdfish) asks simulated customers one product question, each alone, and checks the method against a real survey first. [mf-stability](https://github.com/alirezavafisani/mf-stability) measures how often matrix factorization changes its answer when only the random seed changes. I also have an open pull request to Meta's [DCPerf](https://github.com/facebookresearch/DCPerf/pull/962).
+
+### Experience
+
+Data science co-op at Enbridge, fall 2024. I built a Power BI dashboard on Databricks that updates itself and tracks about 100 machine learning models, for the lab director and the CIO.
+
+AI research assistant in the Visualization and Graphics Group at the University of Calgary, summer 2026. Machine learning research student at the Calgary Machine Learning Lab in summer 2024, and at the Biostatistics and Health Data Science Lab in summer 2022.
+
+### Certifications
+
+AWS Certified Machine Learning, Specialty. AI Engineer Core Track on LLM engineering, RAG, QLoRA and agents (Udemy).
+
+alireza.vafisani@ucalgary.ca
