@@ -1,27 +1,17 @@
 ## Alireza Vafisani
 
-I study computer science at the University of Calgary, with a minor in data science, and I finish in December 2026. I use AI to solve a customer's business problem. I am looking for a full time AI engineering job in Canada, and I live in Calgary.
+I am finishing computer science at the University of Calgary in December 2026. I build AI tools that solve a real customer's problem, and I want to do that as a forward deployed AI engineer. I live in Calgary.
 
-### Built and deployed
+**[MenuElf](https://menuelfapp.com)** searches dishes, not restaurants. Type a craving and see every matching dish across 555 Calgary restaurants, cheapest first. OpenAI embeddings, FastAPI, live on Railway. [Code](https://github.com/alirezavafisani/MenuElf)
 
-**IRIS** is a staff scheduling app for the managers of an eye clinic where I work. It uses Python, FastAPI and the Claude API, with hybrid search over approved answers. The code is not public yet.
+**IRIS** is a staff scheduling and question answering app I built for the managers of the eye clinic where I work. Python, FastAPI and the Claude API. It is private because it serves a real clinic.
 
-**GenVolVis** is a three agent pipeline that turns a written request into a 3D volume rendering. It is live at [genvolvis.app](https://genvolvis.app). The code is not public yet.
+**[GenVolVis](https://genvolvis.app)** turns a written request into a 3D volume rendering, with a model that writes the settings and another that judges the picture. Live on AWS.
 
-**[MenuElf](https://github.com/alirezavafisani/MenuElf)** searches dishes across Calgary restaurants by what you are craving. It is live at [menuelfapp.com](https://menuelfapp.com).
+**[DCPerf pull request](https://github.com/facebookresearch/DCPerf/pull/962)** fixes how Meta's open source server benchmark reads a hardware counter on two Arm chips. Imported for review by a Meta engineer, not merged yet.
 
-### Other work
+**[mf-stability](https://github.com/alirezavafisani/mf-stability)** reruns five matrix factorization methods with only the random seed changed, and finds that three perfect scores were library defaults.
 
-[crowdfish](https://github.com/alirezavafisani/crowdfish) asks simulated customers one product question, each alone, and checks the method against a real survey first. [mf-stability](https://github.com/alirezavafisani/mf-stability) measures how often matrix factorization changes its answer when only the random seed changes. I also have an open pull request to Meta's [DCPerf](https://github.com/facebookresearch/DCPerf/pull/962).
+I build by directing Claude Code. I write the spec, keep the steps small, let the tests decide, and read every change.
 
-### Experience
-
-Data science co-op at Enbridge, fall 2024. I built a Power BI dashboard on Databricks that updates itself and tracks about 100 machine learning models, for the lab director and the CIO.
-
-AI research assistant in the Visualization and Graphics Group at the University of Calgary, summer 2026. Machine learning research student at the Calgary Machine Learning Lab in summer 2024, and at the Biostatistics and Health Data Science Lab in summer 2022.
-
-### Certifications
-
-AWS Certified Machine Learning, Specialty. AI Engineer Core Track on LLM engineering, RAG, QLoRA and agents (Udemy).
-
-alireza.vafisani@ucalgary.ca
+alireza.vafisani@ucalgary.ca · [alirezavafisani.com](https://alirezavafisani.com)
