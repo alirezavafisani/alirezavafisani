@@ -10,7 +10,9 @@ I am finishing computer science at the University of Calgary in December 2026. I
 
 **[DCPerf pull request](https://github.com/facebookresearch/DCPerf/pull/962)** fixes how Meta's open source server benchmark reads a hardware counter on two Arm chips. Imported for review by a Meta engineer, not merged yet.
 
-**[mf-stability](https://github.com/alirezavafisani/mf-stability)** reruns five matrix factorization methods with only the random seed changed, and finds that three perfect scores were library defaults.
+**[mf-stability](https://github.com/alirezavafisani/mf-stability)** is my 2022 summer research, rebuilt on public data. It resamples the data 1000 times and measures how much NMF, PCA, LDA and Dictionary Learning change, first on simulated data and then on blood cell gene data.
+
+**[distillation-fairness](https://github.com/alirezavafisani/distillation-fairness)** is my 2024 summer research. It distills a BERT teacher into a smaller DistilBERT student at several temperatures, then checks whether the student treats reviews by women and men the same.
 
 I build by directing Claude Code. I write the spec, keep the steps small, let the tests decide, and read every change.
 
