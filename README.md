@@ -1,6 +1,6 @@
 ## Alireza Vafisani
 
-I am finishing computer science at the University of Calgary in December 2026. I build AI tools that solve a real customer's problem, and I want to do that as a forward deployed AI engineer. I live in Calgary.
+I am finishing computer science at the University of Calgary in December 2026. I build AI tools that solve problems, and I want to do that as a forward deployed AI engineer.
 
 **[MenuElf](https://menuelfapp.com)** searches dishes, not restaurants. Type a craving and see every matching dish across 555 Calgary restaurants, cheapest first. OpenAI embeddings, FastAPI, live on Railway. [Code](https://github.com/alirezavafisani/MenuElf)
 
